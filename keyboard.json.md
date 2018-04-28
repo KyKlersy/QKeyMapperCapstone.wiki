@@ -71,6 +71,7 @@ finally, **keys** is an array where each of the keys in your keyboard are define
     "binding": {...},
     "matrix": {...}
 }
+```
 
 **graphics** is defined as follows:
 ```
