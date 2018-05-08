@@ -90,10 +90,10 @@ recall that "ui_desc" describes the graphical row and column information for you
     "on_hold": [ ... ]
 }
 ```
-"on_tap" specifies the action of that key when it is pressed and released naturally. "on_hold" specifies the action of the key when it is pressed and held down. They are both defined as an array of key codes found [here](https://docs.qmk.fm/keycodes). To specify a single action, put exactly one item into the array. For macros, specify delays in terms of milliseconds as "<number of miliseconds>ms" and specify key down and key up signals by placing a + or - in front of the key code respectively. for example:
+"on_tap" specifies the action of that key when it is pressed and released naturally. "on_hold" specifies the action of the key when it is pressed and held down. They are both defined as an array of key codes. You can find the complete list of valid key codes [here](https://github.com/KyKlersy/QKeyMapperCapstone/blob/master/GuiShellTest/Resources/key_name_to_kc_mapping.csv) Additionally, only modifier keys are valid in the "on_hold" list. You can find those key codes [here](https://github.com/KyKlersy/QKeyMapperCapstone/blob/master/GuiShellTest/Resources/supportedOnHoldMacroModifiers.csv). Use only the names to the left of the comma to specify your keys. To specify a single action, put exactly one item into the array. For macros, specify delays in terms of milliseconds as "<number of miliseconds>ms" and specify key down and key up signals by placing a + or - in front of the key code respectively. for example:
 ```
 "binding": {
-    "on_tap": [ "+KC_LCTRL", "10ms", "KC_C", "10ms", "-KC_LCTRL" ]
+    "on_tap": [ "+", "LEFT CONTROL", ""10ms", "C", "10ms", "-", "LEFT CONTROL" ]
 }
 ```
 will define a copy macro for the key it is defined in. Notice that it is not necessary to define a field if you do not use it.
